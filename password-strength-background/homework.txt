@@ -1,0 +1,7 @@
+Homework:
+1. Create a new branch in your GitHub repository
+2. Find one of the projects and clone it to your local repository
+3. Create a new file called homework.txt and write this homework on it
+4. Push the whole content on your new branch
+Branch used: Chris
+Project used: password-strength-background
